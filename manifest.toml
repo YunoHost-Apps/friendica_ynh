@@ -7,7 +7,7 @@ name = "Friendica"
 description.en = "Decentralized Social Network"
 description.fr = "Réseau social décentralisé"
 
-version = "2026.05-1~ynh1"
+version = "2026.05-1~ynh2"
 
 maintainers = ["trendless"]
 
@@ -61,11 +61,12 @@ ram.runtime = "150M"
         autoupdate.strategy = "latest_github_tag"
 
         [resources.sources.bookface]
-        url = "https://gitlab.com/randompenguin/bookface/-/archive/2.0/bookface-2.0.tar.gz"
-        sha256 = "a0318f862b421c4fdfe03cef20198ec6520ac9e143d92322399875e4e0de1607"
-        #autoupdate.upstream = "https://gitlab.com/randompenguin/bookface"
-        #autoupdate.strategy = "latest_gitlab_release"
-        #autoupdate.asset = ".*\\.tar\\.gz"
+        url = "https://github.com/YunoHost-Apps/friendica_ynh/releases/download/bookface-2.1.6/bookface-2.1.6.tar.gz"
+        sha256 = "sha256:2049dae2000b588110289decff5c74cbe1f11d28b687c37c5b4f28e5e10543a1"
+        #autoupdate.upstream = "https://github.com/YunoHost-Apps/friendica_ynh"
+        #autoupdate.strategy = "latest_github_release"
+        #autoupdate.version_regex = "bookface-\\d+\\.\\d+\\.\\d+"
+        #autoupdate.asset = "bookface-\\d+(\\.\\d+)+\\.*\\.tar\\.gz"
 
 [resources.system_user]
 
