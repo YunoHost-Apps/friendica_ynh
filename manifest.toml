@@ -62,7 +62,7 @@ ram.runtime = "150M"
 
         [resources.sources.bookface]
         url = "https://github.com/YunoHost-Apps/friendica_ynh/releases/download/bookface-2.1.6/bookface-2.1.6.tar.gz"
-        sha256 = "sha256:2049dae2000b588110289decff5c74cbe1f11d28b687c37c5b4f28e5e10543a1"
+        sha256 = "2049dae2000b588110289decff5c74cbe1f11d28b687c37c5b4f28e5e10543a1"
         #autoupdate.upstream = "https://github.com/YunoHost-Apps/friendica_ynh"
         #autoupdate.strategy = "latest_github_release"
         #autoupdate.version_regex = "bookface-\\d+\\.\\d+\\.\\d+"
